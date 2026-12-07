@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>MAS_Labs</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!-- Основная библиотека JADE -->
+        <dependency>
+            <groupId>com.tilab.jade</groupId>
+            <artifactId>jade</artifactId>
+            <version>4.6.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/libs/jade.jar</systemPath>
+        </dependency>
+
+        <!-- Библиотека инструментов JADE (RMA, Sniffer, Dummy Agent, DF GUI) -->
+        <dependency>
+            <groupId>com.tilab.jade</groupId>
+            <artifactId>jade-tools</artifactId>
+            <version>4.6.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/libs/jadeTools.jar</systemPath>
+        </dependency>
+
+        <!-- Библиотека кодирования Base64 -->
+        <dependency>
+            <groupId>com.tilab.jade</groupId>
+            <artifactId>base64</artifactId>
+            <version>1.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/libs/Base64.jar</systemPath>
+        </dependency>
+
+        <!-- Библиотека поддержки протокола CORBA IIOP -->
+        <dependency>
+            <groupId>com.tilab.jade</groupId>
+            <artifactId>iiop</artifactId>
+            <version>1.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/libs/orb-iiop.jar</systemPath>
+        </dependency>
+    </dependencies>
+
+</project>
